@@ -1,0 +1,32 @@
+# Android / Gradle
+.gradle/
+local.properties
+build/
+app/build/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Signing / secrets
+*.jks
+*.keystore
+keystore.properties
+
+# Generated captures
+captures/
+
+# Native build outputs
+.cxx/
+
+# Kotlin / Java crash logs
+hs_err_pid*
+replay_pid*
